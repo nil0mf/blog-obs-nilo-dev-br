@@ -1,5 +1,5 @@
 ---
-dg-publish: false
+dg-publish: true
 permalink: /2026-12-19-adicionando-o-plugin-git-no-obsidian/
 title: 2026-12-19 - Adicionando o plugin git no obsidian
 tags:
