@@ -1,5 +1,5 @@
 ---
-title: "[[2026-12-19 - Adicionando o plugin git no obsidian]]"
+title: 2026-12-19 - Adicionando o git no obsidian
 created:
   "{ date:YYYY-MM-DD }":
 tags:
